@@ -1,3 +1,20 @@
+
+
+
+
+
+# My Project
+
+🚀 **Live Project Demo**
+
+👉 [Click Here to View My Published Project](https://human-development-index-hdi-predictor-main.ai.studio)
+
+---
+
+
+
+
+
 # Human Development Index (HDI) Predictor
 
 ## Project Overview
